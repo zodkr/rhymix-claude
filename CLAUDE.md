@@ -1,7 +1,7 @@
 # Zod Core Development Guide
 
 ## Top Priority
-- **Always consult `docs/` folder FIRST** when any changes to this repository are required. Project-specific documentation, conventions, and decisions are maintained in `docs/` and take precedence over general assumptions.
+- Project-specific documentation, conventions, and decisions live in `docs/` and take precedence over general assumptions. Read the relevant page before changing code that depends on Rhymix behavior or a project convention.
 
 ## Overview
 
@@ -111,7 +111,6 @@ When working with Rhymix framework features you're unfamiliar with:
 - **Full File Context**: Read the whole file before modifying it, including how its dependencies are loaded (autoloader vs manual `require`)
 - **Minimal Change Principle**: Modify only the problematic parts minimally; avoid restructuring entire logic
 - **Language-Specific Considerations**: Understand exact behavior of language features (e.g., PHP array merging: `array_merge` vs `+`, autoloading vs manual requires)
-- **Step-by-Step Validation**: Make small changes and verify results; avoid large changes at once
 - **Priority-Based Improvement**: When encountering code issues, follow this priority order:
   1. **Security** - Fix vulnerabilities immediately
   2. **Maintainability** - Improve code readability and structure
